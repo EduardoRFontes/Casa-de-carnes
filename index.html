@@ -192,7 +192,7 @@ const LOJA = {
   cidade: "Itapetinga e Vitória da Conquista – BA",
 
   // TROQUE pelo número real da loja: 55 + DDD + número, sem espaços ou traços
-  whatsapp: "5577999999999000",
+  whatsapp: "5577999999999",
 
   // Página inicial
   titulo: "Cortes nobres, do balcão à sua brasa.",
@@ -239,7 +239,17 @@ const FOTO_CONTRAFILE = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ
 const FOTO_MAMINHA = "https://edge.osuper.com.br/sf_YsbpUZaKyny2bFy5_e2rQJxU=/1600x0/smart/https://osuper-ecommerce-koch.s3.sa-east-1.amazonaws.com/798feeb5-MaminhaBovinaInteiroVcuoKg_29182.jpeg";
 const FOTO_FRALDINHA = "https://phygital-files.mercafacil.com/bandeirante-supermercado/uploads/produto/carne_bovina_fraldinha_comum_kg_2beca33e-ae4b-481e-8a7b-b29568f451dc.jfif";
 const FOTO_TOMAHAWK = "https://cortedeourocarnes.com.br/wp-content/uploads/2020/05/tomahawk_angus-1.jpg";
-
+const FOTO_PATINHO_MOIDO = "https://sanagansmeatlocker.com/cdn/shop/products/Ground-Beef.jpg?v=1595027139&width=800";
+const FOTO_STROGONOFF_FRANGO = "https://media.naheed.pk/catalog/product/cache/5b60342678483054dc65fbcc09a9248e/1/2/1268491-5.jpg";
+const FOTO_FILE_FRANGO = "https://koefisathome.ch/cdn/shop/products/Tischgrill_Poulet_ohne_Schild_1500x.jpg?v=1624022032";
+const FOTO_STROGONOFF_BOVINO = "https://covabra.vtexassets.com/arquivos/ids/555199/93032.jpg?v=638925483587970000";
+const FOTO_KIT_FOGO_P2 = "image/kit-fogo-p2.jpg";
+const FOTO_KIT_FOGO_P3 = "image/kit-fogo-p3.jpg";
+const FOTO_KIT_PREMIUM = "image/kit-premium.jpg";
+const FOTO_KIT_SEMANA_LEVE = "image/kit-semana-leve.jpg";
+const FOTO_KIT_FAMILIA = "image/kit-familia.jpg";
+const FOTO_FRALDINHA_RECHEADA = "image/fraldinha-recheada.jpg";
+const FOTO_PANCETA_RECHEADA = "image/panceta-recheada.jpg";
 
 
 
@@ -327,6 +337,138 @@ const PRODUTOS = [
     porcao: "Serve de 2 a 3 pessoas",
     dica: "Sele dos dois lados e finalize em fogo indireto.",
     foto: FOTO_TOMAHAWK,
+  },
+  {
+    slug: "patinho-moido-500g",
+    nome: "Patinho moído (500g)",
+    preco: 26.90,
+    frase: "Praticidade e leveza no dia a dia",
+    descricao: "Carne moída selecionada com baixo teor de gordura, ideal para refogados, molhos, hambúrgueres e receitas rápidas da rotina.",
+    corte: "Traseiro bovino (patinho)",
+    ponto: "Bem cozido",
+    porcao: "Embalagem de 500 g (serve cerca de 3 a 4 porções)",
+    dica: "Refogue em fogo médio-alto sem mexer em excesso no início para dourar bem.",
+    foto: FOTO_PATINHO_MOIDO,
+  },
+  {
+    slug: "strogonoff-de-frango-500g",
+    nome: "Strogonoff de frango (500g)",
+    preco: 17.90,
+    frase: "Cubos prontos para o seu preparo",
+    descricao: "Peito de frango cortado em cubos uniformes na medida certa para strogonoff, refogados rápidos, escondidinhos e massas.",
+    corte: "Peito de frango em cubos",
+    ponto: "Bem cozido e suculento",
+    porcao: "Embalagem de 500 g (serve cerca de 3 a 4 porções)",
+    dica: "Aqueça bem a frigideira antes de adicionar os cubos para não soltarem muita água.",
+    foto: FOTO_STROGONOFF_FRANGO,
+  },
+  {
+    slug: "file-de-frango-500g",
+    nome: "Filé de frango (500g)",
+    preco: 17.90,
+    frase: "Versatilidade leve para toda a semana",
+    descricao: "Filés selecionados de frango, fáceis de temperar e preparar na grelha, frigideira ou air fryer para refeições práticas.",
+    corte: "Peito de frango em filés",
+    ponto: "Bem cozido e macio",
+    porcao: "Embalagem de 500 g (serve cerca de 3 a 4 porções)",
+    dica: "Tempere com antecedência e grelhe em fogo médio para não ressecar.",
+    foto: FOTO_FILE_FRANGO,
+  },
+  {
+    slug: "strogonoff-bovino-500g",
+    nome: "Strogonoff bovino (500g)",
+    preco: 32.90,
+    frase: "Tiras de alcatra prontas para refogar",
+    descricao: "Corte de alcatra em cubos/tiras pensado para agilizar o preparo de strogonoff e pratos rápidos com carne macia e saborosa.",
+    corte: "Alcatra bovina em cubos",
+    ponto: "Ao ponto a bem passado",
+    porcao: "Embalagem de 500 g (serve cerca de 3 a 4 porções)",
+    dica: "Sele rapidamente em porções pequenas para manter a maciez da alcatra.",
+    foto: FOTO_STROGONOFF_BOVINO,
+  },
+  {
+    slug: "kit-fogo-p2",
+    nome: "Kit fogo p/2",
+    preco: 89.90,
+    frase: "Churrasco na medida para dois",
+    descricao: "Combinação equilibrada para dois: 350 g de picanha, 250 g de linguiça toscana, 200 g de frango e 100 g de coração de frango.",
+    corte: "Kit misto (bovino, suíno e aves)",
+    ponto: "Conforme preferência de cada corte",
+    porcao: "900 g ao todo (ideal para 2 pessoas)",
+    dica: "Comece pelo coração e linguiça enquanto a picanha descansa antes do fatiamento.",
+    foto: FOTO_KIT_FOGO_P2, // Substitua pela URL da foto do kit se preferir
+  },
+  {
+    slug: "kit-fogo-p3",
+    nome: "Kit fogo p/3",
+    preco: 139.90,
+    frase: "Mais variedade para reunir três pessoas",
+    descricao: "Seleção completa com 450 g de picanha, 300 g de contrafilé, 300 g de linguiça e 250 g de coração de frango.",
+    corte: "Kit misto (bovino, suíno e aves)",
+    ponto: "Conforme preferência de cada corte",
+    porcao: "1,3 kg ao todo (ideal para 3 pessoas)",
+    dica: "Separe as carnes de cozimento mais rápido na grelha para servir tudo quente.",
+    foto: FOTO_KIT_FOGO_P3, // Substitua pela URL da foto do kit se preferir
+  },
+  {
+    slug: "kit-fogo-e-brasa-premium",
+    nome: "Kit FOGO&BRASA premium",
+    preco: 499.90,
+    frase: "Seleção nobre para ocasiões especiais",
+    descricao: "Kit especial com 400 g de Wagyu, 400 g de Bife Ancho, 400 g de Prime Rib, 350 g de Picanha Premium e 250 g de Denver Steak.",
+    corte: "Cortes bovinos premium",
+    ponto: "Mal passado a ao ponto",
+    porcao: "1,8 kg ao todo (serve cerca de 4 a 6 pessoas)",
+    dica: "Use apenas sal de parrilla ou sal grosso fino para valorizar o marmoreio.",
+    foto: FOTO_KIT_PREMIUM, // Substitua pela URL da foto do kit se preferir
+  },
+  {
+    slug: "kit-semana-leve",
+    nome: "Kit semana leve (1,5kg)",
+    preco: 79.90,
+    frase: "Rotina resolvida com 1,5 kg variados",
+    descricao: "Kit prático para a semana com 1,5 kg ao total: 500 g de frango, 500 g de carne e 500 g de bife.",
+    corte: "Kit misto (aves e bovino)",
+    ponto: "Conforme o preparo escolhido",
+    porcao: "1,5 kg ao todo",
+    dica: "Deixe as porções já divididas na geladeira ou freezer para facilitar o dia a dia.",
+    foto: FOTO_KIT_SEMANA_LEVE, // Substitua pela URL da foto do kit se preferir
+  },
+  {
+    slug: "kit-familia",
+    nome: "Kit família (2kg)",
+    preco: 119.90,
+    frase: "2 kg de praticidade para a família toda",
+    descricao: "Composto por 500 g de strogonoff, 500 g de bife, 500 g de filé de frango ou frango em cubos e 500 g de carne moída.",
+    corte: "Kit misto (bovino e aves)",
+    ponto: "Conforme o preparo escolhido",
+    porcao: "2 kg ao todo",
+    dica: "Ótima base para montar o cardápio da semana variando entre grelhados e refogados.",
+    foto: FOTO_KIT_FAMILIA, // Substitua pela URL da foto do kit se preferir
+  },
+  {
+    slug: "fraldinha-recheada-bacon-e-queijo",
+    nome: "Fraldinha recheada com bacon e queijo",
+    preco: 79.90,
+    frase: "Recheio cremoso e defumado no ponto certo",
+    descricao: "Fraldinha selecionada e recheada com bacon e queijo, combinando a suculência do corte com um recheio marcante para o forno ou churrasqueira.",
+    corte: "Traseiro bovino recheado",
+    ponto: "Ao ponto ou bem assada",
+    porcao: "Cerca de 300 g por pessoa (preço por kg)",
+    dica: "Asse em fogo médio para dourar por fora e derreter o recheio sem ressecar a carne.",
+    foto: FOTO_FRALDINHA_RECHEADA,
+  },
+  {
+    slug: "panceta-suina-recheada-bacon-e-farofa",
+    nome: "Panceta suína recheada com bacon e farofa",
+    preco: 59.90,
+    frase: "Crocância por fora e farofa temperada por dentro",
+    descricao: "Panceta suína enrolada e recheada com bacon e farofa, ideal para assados que pedem casquinha crocante e interior úmido e saboroso.",
+    corte: "Barriga suína recheada",
+    ponto: "Bem passada e pururuca/dourada",
+    porcao: "Cerca de 250 a 300 g por pessoa (preço por kg)",
+    dica: "Mantenha bem amarrada ou presa durante o cozimento e finalize com calor alto para dourar.",
+    foto: FOTO_PANCETA_RECHEADA,
   },
 ];
 
